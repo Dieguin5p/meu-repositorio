@@ -1,0 +1,26 @@
+/* Estilização básica do corpo */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+.container {
+    text-align: center;
+}
+
+/* Estado inicial do texto */
+.texto-interativo {
+    color: #333; /* Cor original (cinza escuro) */
+    cursor: pointer; /* Muda o ícone do mouse para a "mãozinha" */
+    transition: color 0.3s ease; /* Faz a transição durar 0.3 segundos */
+}
+
+/* Estado quando o mouse passa por cima */
+.texto-interativo:hover {
+    color: #3498db; /* Nova cor (azul) */
+}
